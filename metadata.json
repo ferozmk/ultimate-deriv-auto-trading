@@ -1,0 +1,6 @@
+{
+  "name": "Ultimate Deriv Auto Trading Bot",
+  "description": "A production-grade algorithmic auto trading bot for Deriv using real-time WebSockets, advanced technical indicators (RSI, EMA, ATR), strict risk management (Martingale, stop loss, take profit), and a gorgeous dark mode interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
